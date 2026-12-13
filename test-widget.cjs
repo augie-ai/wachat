@@ -42,6 +42,10 @@ for (const number of ['', '+919876543210', '123', '01234567', '1234567890123456'
 }
 assert(!html.includes('Start 14-day free trial'));
 assert(!html.includes('₹199'));
-assert(html.includes('utm_content=installation_help'));
+assert(html.includes('data-step="widget_installation_help"'));
+assert(!html.includes('utm_source=wachat'));
+assert(html.includes('href="https://getwaani.com/signup"'));
+assert(!standalone.includes('getwaani.com/signup'));
+assert(!hosted.includes('getwaani.com/signup'));
 new vm.Script(fs.readFileSync('widget.js', 'utf8'));
 console.log('PASS: hosted JS round-trip, script breakout, standalone HTML escaping, number validation, CTA and removed offers');
