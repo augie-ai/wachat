@@ -28,7 +28,11 @@
 <meta property="og:locale" content="en_IN">
 
 <!-- Twitter Card -->
-<meta name="twitter:card" content="summary">
+<meta property="og:image" content="https://getwaani.com/share/wachat">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://getwaani.com/share/wachat">
 <meta name="twitter:title" content="WAChat by Waani — Free WhatsApp Widget Generator">
 <meta name="twitter:description" content="Create a free WhatsApp chat button for your website. No signup; the small credit link is optional. Choose standalone or hosted code, with HTML and WordPress installation guides.">
 
@@ -52,7 +56,9 @@
 </script>
 <title>Free WhatsApp Chat Widget for Your Website | WAChat</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet"></noscript>
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 
@@ -62,7 +68,7 @@
   --bg3: #E8E7E2;
   --text: #1A1A18;
   --text2: #5C5B56;
-  --text3: #8A8983;
+  --text3: #595853;
   --green: #25D366;
   --green-dark: #128C7E;
   --green-light: #DCF8C6;
@@ -391,7 +397,7 @@ body {
   max-width: 260px;
   color: #303030;
 }
-.wa-message .time { font-size: 0.65rem; color: #999; text-align: right; margin-top: 4px }
+.wa-message .time { font-size: 0.75rem; color: #595853; text-align: right; margin-top: 4px }
 
 .wa-popup-footer {
   padding: 12px 16px;
@@ -415,7 +421,7 @@ body {
   transition: opacity 0.2s;
 }
 .wa-cta-btn:hover { opacity: 0.9 }
-.wa-cta-btn svg { width: 18px; height: 18px; fill: white }
+.wa-cta-btn svg { width: 18px; height: 18px; fill: currentColor }
 
 /* Notification badge */
 .wa-badge {
@@ -575,7 +581,7 @@ body {
   font-size: 1.2rem;
   margin-bottom: 0.75rem;
 }
-.feature-card h4 { font-size: 0.95rem; font-weight: 600; margin-bottom: 0.35rem }
+.feature-card h3 { font-size: 0.95rem; font-weight: 600; margin-bottom: 0.35rem }
 .feature-card p { font-size: 0.82rem; color: var(--text2); line-height: 1.5 }
 
 /* ═══ FOOTER ═══ */
@@ -596,7 +602,7 @@ footer {
 <!-- HERO -->
 <section class="hero">
   <div class="hero-badge"><span class="dot"></span> WAChat · A free tool by Waani · No signup</div>
-  <h1>Free WhatsApp chat widget<br>for your <em>website</em></h1>
+  <h1>Free WhatsApp chat widget <br>for your <em>website</em></h1>
   <p>Add a WhatsApp contact button to your website. Free, with no signup. A small &ldquo;Powered by WAChat&rdquo; link is optional. Choose standalone code or a script hosted by WAChat. Visitors send their message in WhatsApp; this is not a chatbot or shared inbox.</p>
 </section>
 
@@ -717,16 +723,16 @@ footer {
               </div>
             </div>
             <div class="wa-popup-footer">
-              <button type="button" title="Preview only; test the generated code on your site" class="wa-cta-btn" id="popupCta" style="background:#25D366">
+              <button type="button" title="Preview only; test the generated code on your site" class="wa-cta-btn" id="popupCta" style="background:#25D366;color:#000">
                 <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.79 23.492l4.613-1.472A11.94 11.94 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818c-2.168 0-4.19-.587-5.932-1.61l-.424-.252-2.74.875.865-2.65-.278-.44A9.77 9.77 0 012.182 12c0-5.422 4.396-9.818 9.818-9.818 5.422 0 9.818 4.396 9.818 9.818 0 5.422-4.396 9.818-9.818 9.818z"/></svg>
                 <span id="popupCtaText">Start chat</span>
               </button>
             </div>
-            <div id="brandingPreview" style="padding:6px;text-align:center;font-size:11px;background:#fff;border-top:1px solid #eee"><a href="https://tools.getwaani.com/" target="_blank" rel="noopener" style="color:#8A8983;text-decoration:none">Powered by WAChat</a></div>
+            <div id="brandingPreview" style="padding:6px;text-align:center;font-size:11px;background:#fff;border-top:1px solid #eee"><a href="https://tools.getwaani.com/" target="_blank" rel="noopener" style="color:#595853;text-decoration:none">Powered by WAChat</a></div>
           </div>
           <button type="button" aria-label="Toggle preview" class="wa-fab" id="fabPreview" style="background:#25D366" onclick="document.getElementById('popupPreview').classList.toggle('hidden')">
             <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.284 7.034L.79 23.492l4.613-1.472A11.94 11.94 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818c-2.168 0-4.19-.587-5.932-1.61l-.424-.252-2.74.875.865-2.65-.278-.44A9.77 9.77 0 012.182 12c0-5.422 4.396-9.818 9.818-9.818 5.422 0 9.818 4.396 9.818 9.818 0 5.422-4.396 9.818-9.818 9.818z"/></svg>
-            <span class="wa-badge" id="badgePreview">1</span>
+            <span class="wa-badge" id="badgePreview" aria-hidden="true">1</span>
           </button>
         </div>
       </div>
@@ -785,22 +791,22 @@ footer {
   <div class="features-grid">
     <div class="feature-card">
       <div class="feature-icon" style="background:#E8F5E9;color:var(--green)">⚡</div>
-      <h4>No framework required</h4>
+      <h3>No framework required</h3>
       <p>Standalone code uses no external scripts. Hosted mode loads widget.js from WAChat. Neither mode needs a framework.</p>
     </div>
     <div class="feature-card">
       <div class="feature-icon" style="background:#FFF3E0;color:#E65100">🇮🇳</div>
-      <h4>India-first design</h4>
+      <h3>India-first design</h3>
       <p>Customize the business name and welcome message for your gym, salon, coaching centre or other business.</p>
     </div>
     <div class="feature-card">
       <div class="feature-icon" style="background:#E3F2FD;color:#1565C0">📱</div>
-      <h4>WhatsApp-native UX</h4>
+      <h3>WhatsApp-native UX</h3>
       <p>Chat popup mimics real WhatsApp — familiar and trustworthy for your customers.</p>
     </div>
     <div class="feature-card">
       <div class="feature-icon" style="background:#FCE4EC;color:#C62828">🔒</div>
-      <h4>Credit link optional</h4>
+      <h3>Credit link optional</h3>
       <p>Free in both modes. Keep the small &ldquo;Powered by WAChat&rdquo; link to support the tool, or switch it off.</p>
     </div>
   </div>
@@ -849,6 +855,15 @@ function updateColorFromText(val) {
   }
 }
 
+// Pick the more legible foreground as visitors adjust the preview color.
+function readableText(hex) {
+  const [r,g,b] = hex.slice(1).match(/../g).map(pair => {
+    const x = parseInt(pair, 16) / 255;
+    return x <= 0.04045 ? x / 12.92 : Math.pow((x + 0.055) / 1.055, 2.4);
+  });
+  return 0.2126*r + 0.7152*g + 0.0722*b > 0.179 ? '#000' : '#fff';
+}
+
 function getDarkerColor(hex) {
   let r = parseInt(hex.slice(1,3),16);
   let g = parseInt(hex.slice(3,5),16);
@@ -881,6 +896,8 @@ function updatePreview() {
     document.getElementById('fabPreview').style.background = color;
     document.getElementById('popupHeader').style.background = darkColor;
     document.getElementById('popupCta').style.background = color;
+    document.getElementById('popupCta').style.color = readableText(color);
+    document.getElementById('popupHeader').style.color = readableText(darkColor);
     document.getElementById('popupName').textContent = name;
     document.getElementById('popupTagline').textContent = tagline;
     document.getElementById('popupMessage').textContent = msg;

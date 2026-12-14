@@ -11,6 +11,10 @@ const context = {window: {}, document: {
 }};
 vm.createContext(context);
 vm.runInContext(source, context);
+assert.equal(context.readableText('#25D366'), '#000');
+assert.equal(context.readableText('#ffffff'), '#000');
+assert.equal(context.readableText('#075e54'), '#fff');
+assert.equal(context.readableText('#000000'), '#fff');
 const text = 'The "Fit" Studio \\ नमस्ते\n</script><img src=x onerror=alert(1)>';
 context.text = text;
 vm.runInContext(`currentTab='hosted'; generateCode('919876543210',text,text,text,text,text,'#25d366','#075e54',true,true)`, context);

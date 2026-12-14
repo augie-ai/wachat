@@ -24,6 +24,9 @@ for url in urls:
     assert sum(t == 'h1' for t, _ in tags) == 1, path
     assert sum(t == 'title' for t, _ in tags) == 1, path
     assert [a['href'] for t, a in tags if t == 'link' and a.get('rel') == 'canonical'] == [url]
+    card = 'https://getwaani.com/share/' + (Path(path).stem or 'wachat')
+    for key, expected in [('og:url', url), ('og:image', card), ('twitter:image', card), ('twitter:card', 'summary_large_image')]:
+        assert [a.get('content') for t, a in tags if t == 'meta' and (a.get('property') or a.get('name')) == key] == [expected], (path, key)
     assert any(t == 'meta' and a.get('name') == 'description' and a.get('content') for t, a in tags)
     assert not any(t == 'meta' and a.get('name') == 'robots' and 'noindex' in a.get('content', '') for t, a in tags)
     for tag, attrs in tags:
