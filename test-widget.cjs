@@ -3,6 +3,10 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const vm = require('node:vm');
 const html = fs.readFileSync('index.html', 'utf8').replace(/\r\n/g, '\n');
+const app = JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
+assert.equal(app.publisher.name, 'Sambhav Tech AI');
+assert.equal(app.publisher['@id'], 'https://sambhavtech.in/#organization');
+assert.ok(html.includes('a product of Sambhav Tech AI'));
 const source = html.slice(html.indexOf('<script>\nfunction toggleSwitch') + 8, html.lastIndexOf('</script>'));
 const elements = {};
 const context = {window: {}, document: {
